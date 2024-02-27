@@ -7,15 +7,15 @@ For å forsikre en tilstrekkelig kodekvalitet tar prosjektet i bruk ESLint som e
 ## Navngiving av brancher
 En branch skal navngis på en måte som forklarer dens hensikt på en klar og tydelig måte. Navnet skal være formattert slik:
 
-<span style="color: red">[feat/ref/chore]</span><span style="color: green;">(&#60;generell kategori&#62;)</span><strong>/</strong><span style="color: blue;">&#60;hva som er nytt&#62;</span>
+<span style="color: red">[feat/ref/chore]</span><strong>/</strong><span style="color: blue;">&#60;hva som er nytt&#62;</span>
 
 Et fornuftig navn kan for eksempel være
 
-<strong>feat(components)/implemented-calendar</strong>
+<strong>feat/implemented-calendar</strong>
 
 eller
 
-<strong>ref(components)/calendar-select-bug</strong>
+<strong>ref/calendar-select-bug</strong>
 
 Det siste eksempelet omhandler altså en refaktorering som fikser en bug i kalenderkomponenten.
 
@@ -33,7 +33,7 @@ TLDR;-en på videoen er som følger:
 	- D - **Dependency Inversion**: Gjør komponenten så generell som overhodet mulig. Den skal kunne fungere i en hvilken som helst kontekst. Se videoen for mer utfyllende eksempel.
 
 ## Navngiving av komponenter
-Fila som en komponent ligger inni skal alltid navngis med `PascalCalsing`. Dette er for å lett kunne skille mellom komponenter og sider, ettersom at nye sider i `pages`-mappa navngis med `lowercasing`. 
+Ettersom at dette prosjektet bruker shadcn, som allerede har sin egen (og litt sære) navngivingskonvensjon, velger vi å følge denne. Hvis det er noe tvil, skal filnavnene være slik: `data-table.tsx` (Kebab case) mens selve funksjonsnavnene inne i filen skal være i Pascal case (`DataTable`)
 
 ## Statiske ressurser
 Som nevnt i vercel sin dokumentasjon, skal statiske ressurser slik som bilder og lydfiler lagres i `/public`, og ikke i `/src`-mappa. Dette er for å optimalisere ytelsen av nettsida ettersom at `/public` er en statisk mappe. 
